@@ -21,11 +21,11 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 
 ## Model types Configuration
  
-`  <model-name>:`
+`  <model-name>:` The name of the model type and of the section.
 
     `provider: <openAI | anthropic>` Which LLM provider this model should use ? Default: openAI.
 
-    `visibility: <shared|private>' Shared models have one memory shared with all users, and display the messages with all users within their range. Private models keep a separate conversation per user and will only send their answer to the triggering player. Default: private
+    `visibility: <shared|private>` Shared models have one memory shared with all users, and display the messages with all users within their range. Private models keep a separate conversation per user and will only send their answer to the triggering player. Default: private
 
     `persistent: <true | false>` Should the model have a memory ? Default: true
 
