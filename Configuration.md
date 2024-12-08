@@ -55,11 +55,14 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 
 The name of the section (and so of the limiter) is the name of the model-type to which the limiter will apply.
 If a player has reached the usage limits of a model, the deny-message will be send to him instead of generating a new answer.
-If a player has multiple groups (e.g if he is a vip AND a super-vip), its limit will be the max limit of its group.
+If a player has multiple groups (e.g if he is a vip AND a super-vip), its limit will be the max limit of its 
 
-`  king:`
-    `deny-message: "I'm busy right now, sorry."`
-    `groups:`
-      `default: 3`
-      `vip: 5`
-      `super-vip: 10`
+`deny-message: "I'm busy right now, sorry."`
+
+`groups:`
+
+`  default: 3`
+
+`  vip: 5`
+
+`  super-vip: 10`
