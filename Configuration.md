@@ -7,11 +7,16 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 
 ## General Configuration
 
-`openAI: "Your private API key here"` Your private API key for OpenAI models. \n
-`anthropic: "Your private API key here"` Your private API key for Anthropic models. \n
+`openAI: "Your private API key here"` Your private API key for OpenAI models.
+
+`anthropic: "Your private API key here"` Your private API key for Anthropic models.
+
 `hologram-speed: 0.75` How quick the text generation should be for Hologram Talking NPC ?
+
 `models:` See below
+
 `npcs:` See below 
+
 `usage-limits:` See below
 
 ## Model types Configuration
