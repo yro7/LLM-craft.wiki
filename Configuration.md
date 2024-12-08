@@ -20,8 +20,23 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 `usage-limits:` See below
 
 ## Model types Configuration
+ 
+`  <model-name>:`
+    `provider: <openAI | anthropic>` Which LLM provider this model should use ? Default: openAI.
 
-tt
+    `visibility: <shared|private>' Shared models have one memory shared with all users, and display the messages with all users within their range. Private models keep a separate conversation per user and will only send their answer to the triggering player. Default: private
+
+    `persistent: <true | false>` Should the model have a memory ? Default: true
+
+    `prefix: <String>"` The prefix of the model, for example its name.
+
+    `system-prompt: <String>"` most important part : how will the model act.
+
+    `temperature: [0;2]` What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.
+
+    `max-tokens: Integer` The maximum number of tokens that can be generated in the chat completion.
+
+    `frequency-penalty: [-2;2]` Number between -2.0 and 2.0. Positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim.
 
 ## NPC (Talking Citizens) Configuration
 
