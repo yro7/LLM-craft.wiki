@@ -20,11 +20,12 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 `usage-limits:` See below
 
 ## Model types Configuration
-  `<model-name>:` The name of the model type and of the section.
 
-    `provider: <openAI | anthropic>` Which LLM provider this model should use ? Default: openAI.
+  <model-name>: The name of the model type and of the section.
 
-    `visibility: <shared|private>` Shared models have one memory shared with all users, and display the messages with all users within their range. Private models keep a separate conversation per user and will only send their answer to the triggering player. Default: private
+    provider: <openAI | anthropic> Which LLM provider this model should use ? Default: openAI.
+
+    visibility: <shared|private> Shared models have one memory shared with all users, and display the messages with all users within their range. Private models keep a separate conversation per user and will only send their answer to the triggering player. Default: private
 
     persistent: <true | false> Should the model have a memory ? Default: true
 
@@ -37,6 +38,7 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
     max-tokens: Integer The maximum number of tokens that can be generated in the chat completion.
 
     frequency-penalty: [-2;2] Number between -2.0 and 2.0. Positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim.
+
 ## NPC (Talking Citizens) Configuration
 
 tt
