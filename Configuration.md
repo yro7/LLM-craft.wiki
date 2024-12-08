@@ -29,9 +29,9 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 
     persistent: <true | false> Should the model have a memory ? Default: true
 
-    prefix: <String> The prefix of the model, for example its name.
+    prefix: <String>" The prefix of the model, for example its name.
 
-    system-prompt: <String> most important part : how will the model act.
+    system-prompt: <String>" most important part : how will the model act.
 
     temperature: [0;2] What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.
 
@@ -39,9 +39,14 @@ To avoid having one horrendous section, the plugin splits configuration in 4 par
 
     frequency-penalty: [-2;2] Number between -2.0 and 2.0. Positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim.
 
-
 ## NPC (Talking Citizens) Configuration
 
-tt
+`  npc-name:` Whatever you want the talking citizen name to be.
+    `citizen-id:` The ID of the Citizens to which hook the model into (you can get it with /npc in game)
+    `model: ` The name of the model-type, defined before in the config the npc will have.
+    `talking: `
+    `range: 20`
+    `message-only-in-range: true`
+
 
 ## Limiters Configuration
